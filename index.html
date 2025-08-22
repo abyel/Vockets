@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Vocket Store</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+
+     <div class="header">
+    <div class="header-top">
+        <div class="logo-container">
+            <img src="assets/image/logo/logo.jpg" alt="Vall Store Logo" class="logo">
+            <span class="store-name">ocket</span>
+        </div>
+    </div>
+</div>
+
+
+ <style>
+  
+
+    .search-box {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+        padding: 0 20px;
+    }
+
+    .search-container {
+        position: relative;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    #searchInput {
+        width: 100%;
+        padding: 14px 20px;
+        border: 1.5px solid #ddd;
+        border-radius: 12px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        background-color: #fff;
+        outline: none;
+    }
+
+    #searchInput:focus {
+        border-color: #202020;
+        box-shadow: 0 6px 18px rgba(255, 0, 0, 0.2);
+        transform: translateY(-1px);
+    }
+
+    .no-results {
+        text-align: center;
+        color: #555;
+        margin-top: 40px;
+        padding: 20px;
+        display: none; /* defaultnya disembunyikan, bisa ditampilkan pakai JS */
+    }
+
+    .no-results i {
+        font-size: 40px;
+        margin-bottom: 10px;
+        color: #ccc;
+    }
+
+    .no-results h3 {
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    .no-results p {
+        font-size: 14px;
+        color: #777;
+    }
+</style>
+
+
+
+
+
+    <!-- Message for No Search Results -->
+
+
+    <div class="promo-banner slide-up" id="promoBanner">
+      <div>
+    <h3><span class="highlight">Jaminan 100%</span> Uang Kembali</h3>
+    <p>100% uang kembali jika syarat ketentuan berlaku</p>
+    <a href="question.html" class="btn" id="promoButton">Lihat Syarat</a>
+</div>
+
+
+<div class="banner-img">
+    <img src="assets/image/icon/banner/diamond.png" alt="Banner Image" class="promo-image" id="promoBannerImage">
+</div>
+
+        <div class="banner-decoration">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+    </div>
+
+
+    <!-- Category Filter Buttons -->
+    <div class="category-filter">
+        <button class="category-btn active" data-category="all">Semua</button>
+        <button class="category-btn" data-category="streaming">Streaming</button>
+        <button class="category-btn" data-category="editing">Editing</button>
+        <button class="category-btn" data-category="gaming">Artificial intelligence</button>
+        <button class="category-btn" data-category="musik">Musik</button>
+    </div>
+   <div class="search-box">
+    <div class="search-container">
+        <input type="text" placeholder="Cari produk..." id="searchInput">
+    </div>
+</div>
+
+<div class="no-results" id="noResults">
+    <i class="fas fa-search"></i>
+    <h3>Barang yang kamu cari belum ada nih</h3>
+    <p>Coba kata kunci lain atau Hubungi Admin untuk menanyakan item yang kamu inginkan</p>
+</div>
+
+ 
+
+<div class="section-header">
+    <h2>Most Used App</h2>
+</div>
+
+
+    <div class="products-grid slide-up" id="featuredProducts">
+        <div class="product-card" data-category="streaming">
+            <a href="product/netflix-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Top</div>
+                <img src="assets/image/logo/apk/netflix.jpg" alt="Netflix Premium" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Netflix</h3>
+                    <p class="product-desc">Akses semua film dan serial tanpa iklan dalam kualitas 4K</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="product-card" data-category="musik">
+            <a href="product/spotify-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Top</div>
+                <img src="assets/image/logo/apk/spotify.jpg" alt="Spotify Premium" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Spotify</h3>
+                    <p class="product-desc">Dengarkan musik tanpa iklan, download, dan pilih lagu</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="product-card" data-category="editing">
+            <a href="product/capcut-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Top</div>
+                <img src="assets/image/logo/apk/capcut.jpg" alt="Capcut" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Capcut</h3>
+                    <p class="product-desc">Buka semua fitur editing video profesional</p>
+                </div>
+            </a>
+        </div>
+
+          <div class="product-card" data-category="gaming">
+            <a href="product/ChatGPT-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Top</div>
+                <img src="assets/image/logo/apk/ChatGPT.jpg" alt="ChatGPT" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">ChatGPT</h3>
+                    <p class="product-desc">Buka semua fitur editing video profesional</p>
+                </div>
+            </a>
+        </div>
+
+         <div class="product-card" data-category="gaming">
+            <a href="product/blackbox-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Top</div>
+                <img src="assets/image/logo/apk/blackbox.jpg" alt="BlackBox" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">BlackBox</h3>
+                    <p class="product-desc">Buka semua fitur editing video profesional</p>
+                </div>
+            </a>
+        </div>
+
+          <div class="product-card" data-category="gaming">
+            <a href="product/gemnini-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Top</div>
+                <img src="assets/image/logo/apk/gemini.jpeg" alt="Gemnini" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Gemnini</h3>
+                    <p class="product-desc">Buka semua fitur editing video profesional</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="product-card" data-category="editing">
+            <a href="product/canva-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Top</div>
+                <img src="assets/image/logo/apk/canva.jpg" alt="canva" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Canva</h3>
+                    <p class="product-desc">Akses template premium dan fitur desain lengkap</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="product-card" data-category="streaming">
+            <a href="product/youtube-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Top</div>
+                <img src="assets/image/logo/apk/youtube.png" alt="You Tube" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">YouTube</h3>
+                    <p class="product-desc">Tonton video tanpa iklan dan putar di background</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="product-card" data-category="editing">
+            <a href="product/picsart-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Eksklusif</div>
+                <img src="assets/image/logo/apk/picsart.jpg" alt="Picsart Premium" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Picsart</h3>
+                    <p class="product-desc">Editing foto kreatif dengan efek eksklusif</p>
+                </div>
+            </a>
+        </div>
+        <div class="product-card" data-category="editing">
+            <a href="product/wink-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Eksklusif</div>
+                <img src="assets/image/logo/apk/wink.webp" alt="wink Premium" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Wink</h3>
+                    <p class="product-desc">Editing foto kreatif dengan efek eksklusif</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="product-card" data-category="streaming">
+            <a href="product/bstasion-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Eksklusif</div>
+                <img src="assets/image/logo/apk/bstation.jpg" alt="Bstation Premium" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Bilibili</h3>
+                    <p class="product-desc">Nikmati konten premium dengan kualitas terbaik</p>
+                </div>
+            </a>
+        </div>
+       
+        <div class="product-card" data-category="streaming">
+            <a href="product/wetv-list.html" style="text-decoration: none; color: inherit;">
+                <div class="product-badge">Eksklusif</div>
+                <img src="assets/image/logo/apk/wetv.webp" alt="wetv Premium" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Wetv</h3>
+                    <p class="product-desc">Nikmati konten premium dengan kualitas terbaik</p>
+                </div>
+            </a>
+        </div>   
+
+        
+    </div>
+<!-- Tombol Lainnya -->
+<div style="text-align:center; margin: 30px 0;">
+    <a href="selengkapnya.html" 
+       style="margin-bottom:20px;   display: inline-block; padding: 11px 55px; background-color: #202020; color: white; border-radius: 2px; text-decoration: none; font-size: 16px; font-weight: bold; transition: background 0.3s;">
+       Next 
+    </a>
+</div>
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" style="
+position: fixed;
+bottom: 120px;
+right: 20px;
+z-index: 9999;
+border: none;
+outline: none;
+background-color: #080808;
+color: white;
+width: 50px;
+height: 50px;
+border-radius: 50%;
+cursor: pointer;
+box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+display: none;
+display: flex;
+justify-content: center;
+align-items: center;
+">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+   <nav class="navigation">
+  <a href="about-web.html" class="nav-item" data-nav="about">
+    <i class="fas fa-bell nav-icon"></i>
+    <span>Tentang</span>
+  </a>
+  <a href="index.html" class="nav-item active" data-nav="home">
+    <i class="fas fa-home nav-icon"></i>
+    <span>Beranda</span>
+  </a>
+  <a href="question.html" class="nav-item" data-nav="faq">
+    <i class="fas fa-question-circle nav-icon"></i>
+    <span>FAQ</span>
+  </a>
+</nav>
+
+
+
+</body>
+<script src="assets/js/index.js"></script>
+
+</html>
